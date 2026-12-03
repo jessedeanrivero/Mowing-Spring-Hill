@@ -94,7 +94,7 @@
         add('Service', data.service);
         add('Town', data.town);
         add('Address', data.address);
-        note.textContent = 'We\'ll email your price to ' + data.email + ' within 48 hours. Keep an eye on your spam folder just in case.';
+        note.textContent = 'We\'ll email your price to ' + data.email + '. Keep an eye on your spam folder just in case.';
       }
       receipt.hidden = false;
     }
