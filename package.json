@@ -1,0 +1,8 @@
+{
+  "name": "mowing-spring-hill",
+  "private": true,
+  "description": "Static site for mowingspringhill.com (no build step)",
+  "engines": {
+    "node": "22.x"
+  }
+}
