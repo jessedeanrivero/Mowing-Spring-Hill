@@ -185,14 +185,13 @@
 <p style="margin: 0; font-size: 18px; line-height: 1.55; color: #E4EEDD">Send your address. We'll look at your lot and email a firm price within 48 hours.</p>
 </div>
 <div data-form-box style="flex: 1 1 340px; max-width: 460px; background: #fff; border-radius: 20px; padding: 28px">
-<form action="https://formsubmit.co/mowingwebsites@gmail.com" method="POST" data-receipt="quote" style="display: flex; flex-direction: column; gap: 12px">
-<input type="hidden" name="_subject" value="New quote request from mowingspringhill.com (services page)">
-<input type="hidden" name="_template" value="table">
-<input type="hidden" name="_next" value="https://www.mowingspringhill.com/thanks/">
-<input type="hidden" name="_captcha" value="false">
-<input type="hidden" name="_autoresponse" value="Thanks for reaching out to Mowing Spring Hill! We got your quote request and will look at your property and email you a price within 48 hours. If anything changes, just reply to this email.">
+<form action="https://api.web3forms.com/submit" method="POST" data-receipt="quote" style="display: flex; flex-direction: column; gap: 12px">
+<input type="hidden" name="access_key" value="be7f6167-f9d9-45c7-9fac-d9f45a359aa3">
+<input type="hidden" name="subject" value="New quote request from mowingspringhill.com (services page)">
+<input type="hidden" name="from_name" value="Mowing Spring Hill website">
+<input type="hidden" name="redirect" value="https://www.mowingspringhill.com/thanks/">
 <input type="hidden" name="page" value="Services &amp; pricing">
-<input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="display: none">
+<input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" style="display: none">
 <label class="lbl">Name<input class="in" type="text" name="name" autocomplete="name" required></label>
 <label class="lbl">Email<input class="in" type="email" name="email" autocomplete="email" required></label>
 <label class="lbl">Service area<select class="in" name="service_area" required><option value="">Choose your town</option><option>Spring Hill</option><option>Thompson&#x27;s Station</option><option>Franklin</option><option>Columbia</option><option>Brentwood</option><option>Nolensville</option><option>College Grove</option><option>Murfreesboro</option><option>Smyrna</option><option>Nashville</option><option>Somewhere else</option></select></label>

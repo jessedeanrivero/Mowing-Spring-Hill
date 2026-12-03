@@ -62,14 +62,13 @@
 </div>
 </div>
 <div id="quote" data-form-box style="flex: 1 1 320px; max-width: 420px; background: #fff; color: #13231A; border-radius: 20px; padding: 28px; scroll-margin-top: 24px">
-<form action="https://formsubmit.co/mowingwebsites@gmail.com" method="POST" data-receipt="quote" style="display: flex; flex-direction: column; gap: 14px">
-<input type="hidden" name="_subject" value="New quote request: Mowing Brentwood">
-<input type="hidden" name="_template" value="table">
-<input type="hidden" name="_next" value="https://www.mowingspringhill.com/thanks/">
-<input type="hidden" name="_captcha" value="false">
-<input type="hidden" name="_autoresponse" value="Thanks for reaching out to Mowing Spring Hill! We got your quote request and will look at your property and email you a price within 48 hours. If anything changes, just reply to this email.">
+<form action="https://api.web3forms.com/submit" method="POST" data-receipt="quote" style="display: flex; flex-direction: column; gap: 14px">
+<input type="hidden" name="access_key" value="be7f6167-f9d9-45c7-9fac-d9f45a359aa3">
+<input type="hidden" name="subject" value="New quote request: Mowing Brentwood">
+<input type="hidden" name="from_name" value="Mowing Spring Hill website">
+<input type="hidden" name="redirect" value="https://www.mowingspringhill.com/thanks/">
 <input type="hidden" name="page" value="Town page: Brentwood">
-<input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="display: none">
+<input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" style="display: none">
 <h2 class="h" style="font-size: 24px; font-weight: 700">Free Brentwood quote</h2>
 <label class="lbl">Name<input class="in" type="text" name="name" autocomplete="name" required></label>
 <label class="lbl">Email<input class="in" type="email" name="email" autocomplete="email" required></label>
